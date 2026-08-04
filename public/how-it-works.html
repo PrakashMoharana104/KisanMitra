@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How KisanMitra Works — Simple Steps to Direct Trade</title>
+  <meta name="description" content="Learn how KisanMitra connects farmers directly with buyers in simple steps.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kisan: { 50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac', 400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d', 800: '#166534', 900: '#14532d', 950: '#052e16' },
+            earth: { 50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 300: '#fcd34d', 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706', 700: '#b45309', 800: '#92400e', 900: '#78350f' }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-kisan-500 to-kisan-700 flex items-center justify-center shadow-lg"><span class="text-white text-lg">🌾</span></div>
+          <span id="logo-text" class="text-xl font-bold text-white">Kisan<span class="text-kisan-400">Mitra</span></span>
+        </a>
+        <div class="hidden lg:flex items-center gap-1">
+          <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-white/90 hover:text-white">Home</a>
+          <a href="about.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-white/90 hover:text-white">About</a>
+          <a href="how-it-works.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-white">How It Works</a>
+          <a href="marketplace.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-white/90 hover:text-white">Marketplace</a>
+          <a href="contact.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-white/90 hover:text-white">Contact</a>
+        </div>
+        <a href="contact.html" class="hidden lg:block px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-kisan-500 to-kisan-600 text-white shadow-lg hover:scale-105 transition-all">Get Started</a>
+        <button id="mobile-toggle" class="lg:hidden p-2"><div class="w-6 h-5 flex flex-col justify-between"><span id="bar1" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span><span id="bar2" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span><span id="bar3" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span></div></button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="lg:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-500">
+      <div class="bg-white/95 backdrop-blur-xl border-t border-kisan-100 px-4 py-4 space-y-1">
+        <a href="index.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 font-medium">Home</a>
+        <a href="about.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 font-medium">About</a>
+        <a href="how-it-works.html" class="block px-4 py-3 rounded-xl text-kisan-700 bg-kisan-50 font-medium">How It Works</a>
+        <a href="marketplace.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 font-medium">Marketplace</a>
+        <a href="contact.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 font-medium">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-[60vh] flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="images/how-it-works.jpg" alt="Farm fresh produce" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-kisan-900/90 via-kisan-900/75 to-kisan-900/50"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-kisan-300 text-sm font-medium mb-6">How It Works</div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">Simple steps to <span class="text-transparent bg-clip-text bg-gradient-to-r from-kisan-300 to-earth-300">fair trade</span></h1>
+        <p class="mt-6 text-lg text-white/70 leading-relaxed max-w-2xl">Whether you're a farmer looking to sell or a buyer seeking fresh produce, KisanMitra makes it effortless.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR FARMERS -->
+  <section class="py-20 lg:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">For Farmers 🌾</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900">Start selling in <span class="text-gradient">4 easy steps</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-kisan-300 to-kisan-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-kisan-50 to-white border border-kisan-100 hover:border-kisan-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">📱</div>
+            <div class="text-xs font-bold text-kisan-500 tracking-wider mb-2">STEP 01</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Create Your Profile</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Sign up with your phone number. Add your farm details, location, and produce type. Available in 9 languages.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-kisan-300 to-kisan-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-kisan-50 to-white border border-kisan-100 hover:border-kisan-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">📸</div>
+            <div class="text-xs font-bold text-kisan-500 tracking-wider mb-2">STEP 02</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">List Your Produce</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Take a photo, set your price, quantity, and delivery options. Voice-based listing available.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-kisan-300 to-kisan-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-kisan-50 to-white border border-kisan-100 hover:border-kisan-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">🔔</div>
+            <div class="text-xs font-bold text-kisan-500 tracking-wider mb-2">STEP 03</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Receive Orders</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Buyers discover your produce and place orders. Get notified instantly via SMS and app.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-kisan-50 to-white border border-kisan-100 hover:border-kisan-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">💰</div>
+            <div class="text-xs font-bold text-kisan-500 tracking-wider mb-2">STEP 04</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Ship & Get Paid</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Pack and ship using our logistics or self-deliver. Payment released within 24 hours via UPI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR BUYERS -->
+  <section class="py-20 lg:py-32 bg-gradient-to-b from-earth-50/30 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-earth-100 text-earth-700 text-sm font-semibold mb-4">For Buyers 🛒</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900">Fresh produce, <span class="text-transparent bg-clip-text bg-gradient-to-r from-earth-500 to-earth-700">delivered fast</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-earth-300 to-earth-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-earth-50 to-white border border-earth-100 hover:border-earth-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-earth-400 to-earth-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">🔍</div>
+            <div class="text-xs font-bold text-earth-500 tracking-wider mb-2">STEP 01</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Browse & Search</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Explore produce by category, location, price, or organic certification.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-earth-300 to-earth-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-earth-50 to-white border border-earth-100 hover:border-earth-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-earth-400 to-earth-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">💬</div>
+            <div class="text-xs font-bold text-earth-500 tracking-wider mb-2">STEP 02</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Connect with Farmer</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">View profiles, reviews, and certifications. Message farmers directly.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-earth-300 to-earth-100 z-0"></div>
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-earth-50 to-white border border-earth-100 hover:border-earth-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-earth-400 to-earth-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">🛒</div>
+            <div class="text-xs font-bold text-earth-500 tracking-wider mb-2">STEP 03</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Place Your Order</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Add to cart, choose delivery, pay via UPI, cards, or net banking.</p>
+          </div>
+        </div>
+        <div class="relative group reveal-hidden">
+          <div class="relative p-8 rounded-3xl bg-gradient-to-b from-earth-50 to-white border border-earth-100 hover:border-earth-300 hover-lift shadow-sm text-center z-10">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-earth-400 to-earth-600 flex items-center justify-center text-3xl mb-5 shadow-lg group-hover:scale-110 transition-transform">📦</div>
+            <div class="text-xs font-bold text-earth-500 tracking-wider mb-2">STEP 04</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Receive Fresh Produce</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Track in real-time. Receive farm-fresh produce at your doorstep.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="py-20 lg:py-32 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">The Difference</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900">Traditional vs <span class="text-gradient">KisanMitra</span></h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8 reveal-hidden">
+        <div class="p-8 rounded-3xl bg-red-50 border border-red-100">
+          <h3 class="text-xl font-bold text-red-800 mb-6 flex items-center gap-2"><span class="text-2xl">❌</span> Traditional Supply Chain</h3>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✗</span><span class="text-red-700 text-sm">Farmer → Agent → Wholesaler → Retailer → Consumer</span></div>
+            <div class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✗</span><span class="text-red-700 text-sm">Farmer gets only 30-40% of retail price</span></div>
+            <div class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✗</span><span class="text-red-700 text-sm">3-5 days from harvest to consumer</span></div>
+            <div class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✗</span><span class="text-red-700 text-sm">No price transparency</span></div>
+            <div class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✗</span><span class="text-red-700 text-sm">Payment delays of 15-30 days</span></div>
+          </div>
+        </div>
+        <div class="p-8 rounded-3xl bg-kisan-50 border border-kisan-200 shadow-xl shadow-kisan-100/50">
+          <h3 class="text-xl font-bold text-kisan-800 mb-6 flex items-center gap-2"><span class="text-2xl">✅</span> KisanMitra Way</h3>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3"><span class="text-kisan-500 mt-0.5">✓</span><span class="text-kisan-800 text-sm">Farmer → KisanMitra → Consumer (Direct!)</span></div>
+            <div class="flex items-start gap-3"><span class="text-kisan-500 mt-0.5">✓</span><span class="text-kisan-800 text-sm">Farmer gets 80-90% of retail price</span></div>
+            <div class="flex items-start gap-3"><span class="text-kisan-500 mt-0.5">✓</span><span class="text-kisan-800 text-sm">Same-day or next-day delivery</span></div>
+            <div class="flex items-start gap-3"><span class="text-kisan-500 mt-0.5">✓</span><span class="text-kisan-800 text-sm">Real-time market prices visible to all</span></div>
+            <div class="flex items-start gap-3"><span class="text-kisan-500 mt-0.5">✓</span><span class="text-kisan-800 text-sm">Instant UPI payment on delivery</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 lg:py-32 bg-gradient-to-br from-kisan-800 via-kisan-900 to-gray-950 relative overflow-hidden">
+    <div class="absolute top-10 left-10 w-64 h-64 bg-kisan-500/10 rounded-full blur-3xl animate-blob"></div>
+    <div class="absolute bottom-10 right-10 w-80 h-80 bg-earth-500/10 rounded-full blur-3xl animate-blob"></div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-hidden">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white">Ready to get started?</h2>
+      <p class="mt-6 text-lg text-white/60 max-w-2xl mx-auto">Join thousands of farmers and buyers trading directly on KisanMitra.</p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="contact.html" class="px-10 py-5 rounded-2xl font-bold text-lg bg-gradient-to-r from-kisan-400 to-kisan-500 text-kisan-950 shadow-2xl hover:scale-105 transition-all">Get Started Free →</a>
+        <a href="marketplace.html" class="px-10 py-5 rounded-2xl font-bold text-lg glass text-white hover:bg-white/20 transition-all">Browse Marketplace</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gradient-to-b from-kisan-900 to-gray-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center"><span class="text-lg">🌾</span></div>
+          <span class="text-xl font-bold">Kisan<span class="text-kisan-400">Mitra</span></span>
+        </div>
+        <p class="text-gray-500 text-sm">© 2025 KisanMitra. A Design Thinking Project — CUTM1021.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

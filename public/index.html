@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KisanMitra — Farm Fresh, Direct to You</title>
+  <meta name="description" content="KisanMitra connects farmers directly with buyers, eliminating middlemen and improving profits. A Design Thinking innovation project (CUTM1021).">
+  <meta name="keywords" content="farmer marketplace, direct farm, buy from farmers, organic produce, KisanMitra">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kisan: { 50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac', 400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d', 800: '#166534', 900: '#14532d', 950: '#052e16' },
+            earth: { 50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 300: '#fcd34d', 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706', 700: '#b45309', 800: '#92400e', 900: '#78350f' }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="index.html" class="flex items-center gap-2 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-kisan-500 to-kisan-700 flex items-center justify-center shadow-lg shadow-kisan-500/30 group-hover:shadow-kisan-500/50 transition-shadow">
+            <span class="text-white text-lg">🌾</span>
+          </div>
+          <span id="logo-text" class="text-xl font-bold tracking-tight text-white transition-colors">Kisan<span class="text-kisan-400">Mitra</span></span>
+        </a>
+        <div class="hidden lg:flex items-center gap-1">
+          <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-white/90 hover:text-white hover:bg-kisan-500/10">Home</a>
+          <a href="about.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-white/90 hover:text-white hover:bg-kisan-500/10">About</a>
+          <a href="how-it-works.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-white/90 hover:text-white hover:bg-kisan-500/10">How It Works</a>
+          <a href="marketplace.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-white/90 hover:text-white hover:bg-kisan-500/10">Marketplace</a>
+          <a href="contact.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-white/90 hover:text-white hover:bg-kisan-500/10">Contact</a>
+        </div>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="contact.html" id="login-btn" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white hover:bg-white/10 transition-all duration-300">Login</a>
+          <a href="contact.html" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-kisan-500 to-kisan-600 text-white shadow-lg shadow-kisan-500/30 hover:shadow-kisan-500/50 hover:scale-105 transition-all duration-300">Get Started Free</a>
+        </div>
+        <button id="mobile-toggle" class="lg:hidden p-2 rounded-lg" aria-label="Toggle menu">
+          <div class="w-6 h-5 relative flex flex-col justify-between">
+            <span id="bar1" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span>
+            <span id="bar2" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span>
+            <span id="bar3" class="hamburger-bar w-full h-0.5 rounded-full bg-white"></span>
+          </div>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="lg:hidden transition-all duration-500 max-h-0 opacity-0 overflow-hidden">
+      <div class="bg-white/95 backdrop-blur-xl border-t border-kisan-100 px-4 py-4 space-y-1">
+        <a href="index.html" class="block px-4 py-3 rounded-xl text-kisan-700 bg-kisan-50 font-medium">Home</a>
+        <a href="about.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 hover:text-kisan-700 font-medium transition-colors">About</a>
+        <a href="how-it-works.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 hover:text-kisan-700 font-medium transition-colors">How It Works</a>
+        <a href="marketplace.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 hover:text-kisan-700 font-medium transition-colors">Marketplace</a>
+        <a href="contact.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-kisan-50 hover:text-kisan-700 font-medium transition-colors">Contact</a>
+        <div class="pt-3">
+          <a href="contact.html" class="block w-full text-center px-5 py-3 rounded-xl font-semibold bg-gradient-to-r from-kisan-500 to-kisan-600 text-white shadow-lg">Get Started Free</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="images/hero-farmer.jpg" alt="Indian farmer in green field" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-kisan-900/90 via-kisan-900/70 to-kisan-900/40"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-kisan-900/60 via-transparent to-transparent"></div>
+    </div>
+    <div class="absolute top-20 right-10 w-72 h-72 bg-kisan-400/10 rounded-full blur-3xl animate-blob"></div>
+    <div class="absolute bottom-20 left-10 w-96 h-96 bg-earth-400/10 rounded-full blur-3xl animate-blob" style="animation-delay: 2s;"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 lg:pt-40 lg:pb-32">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-kisan-300 text-sm font-medium mb-8 animate-fade-in-up">
+          <span class="w-2 h-2 rounded-full bg-kisan-400 animate-pulse"></span>
+          Design Thinking Project — CUTM1021
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight tracking-tight animate-fade-in-up" style="animation-delay: 0.2s;">
+          Farm Fresh, <span class="text-transparent bg-clip-text bg-gradient-to-r from-kisan-300 to-earth-300">Direct to You</span>
+        </h1>
+        <p class="mt-6 text-lg sm:text-xl text-white/70 leading-relaxed max-w-2xl animate-fade-in-up" style="animation-delay: 0.4s;">
+          KisanMitra connects farmers directly with buyers — eliminating middlemen, ensuring fair prices, and delivering the freshest produce right to your doorstep.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 animate-fade-in-up" style="animation-delay: 0.6s;">
+          <a href="marketplace.html" class="group px-8 py-4 rounded-2xl font-semibold bg-gradient-to-r from-kisan-400 to-kisan-500 text-kisan-950 shadow-2xl shadow-kisan-500/30 hover:shadow-kisan-500/50 hover:scale-105 transition-all duration-300 text-center">
+            Explore Marketplace <span class="inline-block ml-2 group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+          <a href="how-it-works.html" class="px-8 py-4 rounded-2xl font-semibold glass text-white hover:bg-white/20 transition-all duration-300 text-center">How It Works</a>
+        </div>
+        <div class="mt-16 grid grid-cols-3 gap-6 max-w-lg animate-fade-in-up" style="animation-delay: 0.8s;">
+          <div class="text-center sm:text-left">
+            <div class="text-2xl sm:text-3xl font-bold text-white">10K+</div>
+            <div class="text-sm text-white/50 mt-1">Active Farmers</div>
+          </div>
+          <div class="text-center sm:text-left">
+            <div class="text-2xl sm:text-3xl font-bold text-white">50K+</div>
+            <div class="text-sm text-white/50 mt-1">Happy Buyers</div>
+          </div>
+          <div class="text-center sm:text-left">
+            <div class="text-2xl sm:text-3xl font-bold text-white">₹2Cr+</div>
+            <div class="text-sm text-white/50 mt-1">Savings Generated</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 animate-bounce-custom">
+      <div class="w-6 h-10 rounded-full border-2 border-white/30 flex justify-center pt-2">
+        <div class="w-1.5 h-3 rounded-full bg-white/50"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="py-12 bg-kisan-50/50 border-y border-kisan-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-sm font-medium text-gray-500 mb-8 uppercase tracking-wider reveal-hidden">Trusted by leading agricultural organizations</p>
+      <div class="flex flex-wrap items-center justify-center gap-8 lg:gap-16">
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">Tata Trust</div>
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">NABARD</div>
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">ICAR</div>
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">AgriTech India</div>
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">FPO Network</div>
+        <div class="text-gray-400 hover:text-kisan-600 transition-colors font-semibold text-lg tracking-wide cursor-default reveal-hidden">Krishi Vigyan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-20 lg:py-32 bg-white relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-kisan-100/30 rounded-full blur-3xl animate-float"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">Why KisanMitra</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">Everything farmers & buyers <span class="text-gradient">need to thrive</span></h2>
+        <p class="mt-4 text-lg text-gray-500 leading-relaxed">Built from the ground up using Design Thinking principles — we empathized with real farmers and buyers to create solutions that truly work.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">🤝</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Direct Connection</h3>
+          <p class="text-gray-500 leading-relaxed">Connect directly with verified farmers and buyers. No middlemen, no hidden charges — just fair trade.</p>
+        </div>
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">💰</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Better Prices</h3>
+          <p class="text-gray-500 leading-relaxed">Farmers earn 30-40% more while buyers save 20-25%. Everyone benefits when middlemen are removed.</p>
+        </div>
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">🌿</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Certified Organic</h3>
+          <p class="text-gray-500 leading-relaxed">Every organic listing is verified. Get authentic organic produce with complete traceability.</p>
+        </div>
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">🚚</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Farm-to-Door Delivery</h3>
+          <p class="text-gray-500 leading-relaxed">Cold-chain logistics ensure your produce arrives fresh. Track deliveries in real-time.</p>
+        </div>
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">📱</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Easy to Use</h3>
+          <p class="text-gray-500 leading-relaxed">Designed with simplicity in mind. Available in multiple languages for farmers across India.</p>
+        </div>
+        <div class="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-kisan-200 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 reveal-hidden">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform duration-300">🔒</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Secure Payments</h3>
+          <p class="text-gray-500 leading-relaxed">UPI, bank transfers, and escrow protection. Get paid on time, every time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SHOWCASE -->
+  <section class="py-20 lg:py-32 bg-gradient-to-b from-kisan-50/30 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-start sm:items-end justify-between mb-12 gap-4 reveal-hidden">
+        <div>
+          <span class="inline-block px-4 py-1.5 rounded-full bg-earth-100 text-earth-700 text-sm font-semibold mb-4">Fresh Listings</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">Straight from the farm</h2>
+        </div>
+        <a href="marketplace.html" class="text-kisan-600 font-semibold hover:text-kisan-700 transition-colors whitespace-nowrap">View All Products →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- BENEFITS FOR FARMERS -->
+  <section class="py-20 lg:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-24">
+        <div class="reveal-hidden">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">For Farmers</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight mb-6">Grow more, earn more — <span class="text-gradient">with dignity</span></h2>
+          <div class="space-y-5">
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-kisan-100 flex items-center justify-center flex-shrink-0"><span class="text-kisan-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Set Your Own Prices</h4><p class="text-gray-500 text-sm mt-1">No more accepting whatever the mandi offers. You decide your worth.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-kisan-100 flex items-center justify-center flex-shrink-0"><span class="text-kisan-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Reach Thousands of Buyers</h4><p class="text-gray-500 text-sm mt-1">Your produce reaches restaurants, retailers, and consumers across India.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-kisan-100 flex items-center justify-center flex-shrink-0"><span class="text-kisan-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Get Paid Instantly</h4><p class="text-gray-500 text-sm mt-1">Secure UPI payments directly to your bank. No delays, no deductions.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-kisan-100 flex items-center justify-center flex-shrink-0"><span class="text-kisan-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Free Listing</h4><p class="text-gray-500 text-sm mt-1">List unlimited products at zero cost. We grow when you grow.</p></div></div>
+          </div>
+        </div>
+        <div class="reveal-hidden">
+          <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-r from-kisan-200 to-kisan-100 rounded-3xl blur-2xl opacity-50"></div>
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl"><img src="images/hero-farmer.jpg" alt="Empowered farmer" class="w-full h-80 lg:h-96 object-cover"></div>
+          </div>
+        </div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal-hidden order-2 lg:order-1">
+          <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-r from-earth-200 to-earth-100 rounded-3xl blur-2xl opacity-50"></div>
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl"><img src="images/marketplace-hero.jpg" alt="Fresh produce marketplace" class="w-full h-80 lg:h-96 object-cover"></div>
+          </div>
+        </div>
+        <div class="reveal-hidden order-1 lg:order-2">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-earth-100 text-earth-700 text-sm font-semibold mb-4">For Buyers</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight mb-6">Source directly, <span class="text-transparent bg-clip-text bg-gradient-to-r from-earth-500 to-earth-700">save significantly</span></h2>
+          <div class="space-y-5">
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-earth-100 flex items-center justify-center flex-shrink-0"><span class="text-earth-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Farm-Fresh Quality</h4><p class="text-gray-500 text-sm mt-1">Produce harvested and shipped same day. Maximum freshness guaranteed.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-earth-100 flex items-center justify-center flex-shrink-0"><span class="text-earth-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Transparent Pricing</h4><p class="text-gray-500 text-sm mt-1">See exactly what the farmer earns. No hidden markups or commissions.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-earth-100 flex items-center justify-center flex-shrink-0"><span class="text-earth-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Verified Sources</h4><p class="text-gray-500 text-sm mt-1">Every farmer is verified. Know exactly where your food comes from.</p></div></div>
+            <div class="flex gap-4"><div class="w-6 h-6 mt-0.5 rounded-full bg-earth-100 flex items-center justify-center flex-shrink-0"><span class="text-earth-600 text-xs">✓</span></div><div><h4 class="font-semibold text-gray-900">Bulk Orders Welcome</h4><p class="text-gray-500 text-sm mt-1">Hotels, restaurants, retailers — get competitive bulk pricing.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN THINKING -->
+  <section class="py-20 lg:py-32 bg-gradient-to-b from-white to-kisan-50/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">Design Thinking Process</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">Built with <span class="text-gradient">empathy first</span></h2>
+        <p class="mt-4 text-lg text-gray-500">Following Stanford d.school's Design Thinking methodology (CUTM1021), we applied a human-centered approach to solve real agricultural challenges.</p>
+      </div>
+      <div class="relative">
+        <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-kisan-200 via-kisan-400 to-earth-300 -translate-y-1/2"></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div class="relative bg-white rounded-3xl p-6 border border-gray-100 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 text-center reveal-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-3xl mb-4 relative z-10">❤️</div>
+            <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-kisan-500 text-white text-sm font-bold flex items-center justify-center shadow-lg">1</div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Empathize</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Interviewed 50+ farmers and buyers across rural India to understand their pain points.</p>
+          </div>
+          <div class="relative bg-white rounded-3xl p-6 border border-gray-100 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 text-center reveal-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-3xl mb-4 relative z-10">🎯</div>
+            <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-kisan-500 text-white text-sm font-bold flex items-center justify-center shadow-lg">2</div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Define</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Middlemen take 40-60% of profits, leaving farmers underpaid and buyers overpaying.</p>
+          </div>
+          <div class="relative bg-white rounded-3xl p-6 border border-gray-100 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 text-center reveal-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-3xl mb-4 relative z-10">💡</div>
+            <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-kisan-500 text-white text-sm font-bold flex items-center justify-center shadow-lg">3</div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Ideate</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Brainstormed 100+ solutions. KisanMitra emerged as a direct digital marketplace.</p>
+          </div>
+          <div class="relative bg-white rounded-3xl p-6 border border-gray-100 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 text-center reveal-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-3xl mb-4 relative z-10">🔨</div>
+            <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-kisan-500 text-white text-sm font-bold flex items-center justify-center shadow-lg">4</div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Prototype</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Built an MVP with product listing, search, messaging, and UPI payment integration.</p>
+          </div>
+          <div class="relative bg-white rounded-3xl p-6 border border-gray-100 hover-lift shadow-sm hover:shadow-xl transition-all duration-500 text-center reveal-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-kisan-50 to-kisan-100 flex items-center justify-center text-3xl mb-4 relative z-10">🧪</div>
+            <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-kisan-500 text-white text-sm font-bold flex items-center justify-center shadow-lg">5</div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Test</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Tested with 20 farmers and 30 buyers. Iterated 5 times to achieve product-market fit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-20 lg:py-32 bg-kisan-900 relative overflow-hidden">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-kisan-600/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-earth-500/10 rounded-full blur-3xl"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-kisan-300 text-sm font-semibold mb-4 border border-white/10">Testimonials</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">Loved by farmers & buyers</h2>
+        <p class="mt-4 text-lg text-white/50">Real stories from real people whose lives have been transformed.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-8 rounded-3xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-kisan-500/30 transition-all duration-500 hover-lift reveal-hidden">
+          <div class="flex gap-1 mb-4"><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span></div>
+          <p class="text-white/80 leading-relaxed mb-6 text-lg">"KisanMitra changed my life. I was earning ₹15/kg for my basmati rice through middlemen. Now I sell directly at ₹45/kg. My income tripled in just 3 months!"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-white font-bold text-lg">R</div>
+            <div><div class="font-semibold text-white">Rajesh Kumar</div><div class="text-sm text-white/50">Rice Farmer • Punjab</div></div>
+          </div>
+        </div>
+        <div class="p-8 rounded-3xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-kisan-500/30 transition-all duration-500 hover-lift reveal-hidden">
+          <div class="flex gap-1 mb-4"><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span></div>
+          <p class="text-white/80 leading-relaxed mb-6 text-lg">"The quality of produce I get through KisanMitra is unmatched. Fresh vegetables arrive the same day they are harvested. My customers notice the difference!"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-white font-bold text-lg">P</div>
+            <div><div class="font-semibold text-white">Priya Mehta</div><div class="text-sm text-white/50">Restaurant Owner • Mumbai</div></div>
+          </div>
+        </div>
+        <div class="p-8 rounded-3xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-kisan-500/30 transition-all duration-500 hover-lift reveal-hidden">
+          <div class="flex gap-1 mb-4"><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span></div>
+          <p class="text-white/80 leading-relaxed mb-6 text-lg">"As a woman farmer, I struggled to get fair prices. KisanMitra gave me a platform where my organic produce is valued. I now supply to 50+ families directly."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-white font-bold text-lg">S</div>
+            <div><div class="font-semibold text-white">Sunita Devi</div><div class="text-sm text-white/50">Organic Farmer • Uttarakhand</div></div>
+          </div>
+        </div>
+        <div class="p-8 rounded-3xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-kisan-500/30 transition-all duration-500 hover-lift reveal-hidden">
+          <div class="flex gap-1 mb-4"><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span><span class="text-earth-400">★</span></div>
+          <p class="text-white/80 leading-relaxed mb-6 text-lg">"We source all our fruits and vegetables through KisanMitra now. The transparency in pricing and direct farmer relationships have reduced our costs by 25%."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center text-white font-bold text-lg">A</div>
+            <div><div class="font-semibold text-white">Arjun Reddy</div><div class="text-sm text-white/50">Wholesale Buyer • Hyderabad</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-20 lg:py-32 bg-gradient-to-b from-kisan-50/50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">Simple Pricing</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">Start free, <span class="text-gradient">grow limitless</span></h2>
+        <p class="mt-4 text-lg text-gray-500">No hidden fees. No commission on sales. Transparent pricing for every farmer.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div class="relative p-8 rounded-3xl border bg-white border-gray-200 hover:border-kisan-200 shadow-sm transition-all duration-500 hover-lift h-full flex flex-col reveal-hidden">
+          <div class="mb-6">
+            <h3 class="text-lg font-semibold text-gray-900">Kisan Free</h3>
+            <div class="mt-3 flex items-baseline gap-1"><span class="text-4xl font-bold text-gray-900">₹0</span><span class="text-sm text-gray-500">forever</span></div>
+            <p class="mt-3 text-sm text-gray-500">Perfect for individual farmers just getting started.</p>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">List up to 10 products</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">Basic buyer messaging</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">UPI payment support</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">Community support</span></li>
+          </ul>
+          <a href="contact.html" class="block w-full text-center py-3.5 rounded-2xl font-semibold bg-gray-100 text-gray-900 hover:bg-kisan-100 hover:text-kisan-800 transition-all duration-300">Get Started Free</a>
+        </div>
+        <div class="relative p-8 rounded-3xl border bg-kisan-900 border-kisan-700 text-white shadow-2xl shadow-kisan-900/30 md:scale-105 h-full flex flex-col reveal-hidden">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-kisan-400 to-earth-400 text-kisan-950 text-xs font-bold">MOST POPULAR</div>
+          <div class="mb-6">
+            <h3 class="text-lg font-semibold text-kisan-300">Kisan Pro</h3>
+            <div class="mt-3 flex items-baseline gap-1"><span class="text-4xl font-bold text-white">₹299</span><span class="text-sm text-white/50">/month</span></div>
+            <p class="mt-3 text-sm text-white/60">For serious farmers who want to scale their business.</p>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-center gap-3"><span class="text-kisan-400 text-xs">✓</span><span class="text-sm text-white/80">Unlimited product listings</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-400 text-xs">✓</span><span class="text-sm text-white/80">Priority buyer matching</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-400 text-xs">✓</span><span class="text-sm text-white/80">Advanced analytics</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-400 text-xs">✓</span><span class="text-sm text-white/80">Dedicated support</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-400 text-xs">✓</span><span class="text-sm text-white/80">Verified badge</span></li>
+          </ul>
+          <a href="contact.html" class="block w-full text-center py-3.5 rounded-2xl font-semibold bg-gradient-to-r from-kisan-400 to-kisan-500 text-kisan-950 hover:from-kisan-300 hover:to-kisan-400 shadow-lg shadow-kisan-500/20 transition-all duration-300">Start 14-Day Free Trial</a>
+        </div>
+        <div class="relative p-8 rounded-3xl border bg-white border-gray-200 hover:border-kisan-200 shadow-sm transition-all duration-500 hover-lift h-full flex flex-col reveal-hidden">
+          <div class="mb-6">
+            <h3 class="text-lg font-semibold text-gray-900">Kisan Enterprise</h3>
+            <div class="mt-3 flex items-baseline gap-1"><span class="text-4xl font-bold text-gray-900">Custom</span><span class="text-sm text-gray-500">pricing</span></div>
+            <p class="mt-3 text-sm text-gray-500">For FPOs, cooperatives, and large-scale operations.</p>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">Everything in Pro</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">Multi-farm management</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">API access</span></li>
+            <li class="flex items-center gap-3"><span class="text-kisan-500 text-xs">✓</span><span class="text-sm text-gray-600">Account manager</span></li>
+          </ul>
+          <a href="contact.html" class="block w-full text-center py-3.5 rounded-2xl font-semibold bg-gray-100 text-gray-900 hover:bg-kisan-100 hover:text-kisan-800 transition-all duration-300">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 lg:py-32 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-kisan-100 text-kisan-700 text-sm font-semibold mb-4">FAQ</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">Questions? We've got <span class="text-gradient">answers</span></h2>
+      </div>
+      <div class="space-y-4">
+        <details class="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-kisan-200 transition-colors reveal-hidden">
+          <summary class="flex items-center justify-between cursor-pointer"><h3 class="font-semibold text-gray-900 pr-4">How does KisanMitra work?</h3><span class="faq-icon text-kisan-500 text-xl flex-shrink-0">+</span></summary>
+          <p class="mt-4 text-gray-500 leading-relaxed">Farmers list their produce on KisanMitra. Buyers browse, compare, and purchase directly. We handle logistics and secure payments. No middlemen involved!</p>
+        </details>
+        <details class="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-kisan-200 transition-colors reveal-hidden">
+          <summary class="flex items-center justify-between cursor-pointer"><h3 class="font-semibold text-gray-900 pr-4">Is it free for farmers?</h3><span class="faq-icon text-kisan-500 text-xl flex-shrink-0">+</span></summary>
+          <p class="mt-4 text-gray-500 leading-relaxed">Yes! Our basic plan is completely free forever. Farmers can list up to 10 products, receive payments, and connect with buyers at zero cost.</p>
+        </details>
+        <details class="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-kisan-200 transition-colors reveal-hidden">
+          <summary class="flex items-center justify-between cursor-pointer"><h3 class="font-semibold text-gray-900 pr-4">How do you ensure produce quality?</h3><span class="faq-icon text-kisan-500 text-xl flex-shrink-0">+</span></summary>
+          <p class="mt-4 text-gray-500 leading-relaxed">All farmers are verified through a multi-step process. Organic certifications are cross-verified. Buyers can rate and review, ensuring accountability.</p>
+        </details>
+        <details class="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-kisan-200 transition-colors reveal-hidden">
+          <summary class="flex items-center justify-between cursor-pointer"><h3 class="font-semibold text-gray-900 pr-4">What is the Design Thinking connection?</h3><span class="faq-icon text-kisan-500 text-xl flex-shrink-0">+</span></summary>
+          <p class="mt-4 text-gray-500 leading-relaxed">KisanMitra was conceived as a Design Thinking project (CUTM1021) at CUTM. We followed the Stanford d.school methodology — Empathize, Define, Ideate, Prototype, and Test — to create a solution that truly serves farmers and buyers.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="py-20 lg:py-32 bg-gradient-to-br from-kisan-800 via-kisan-900 to-gray-950 relative overflow-hidden">
+    <div class="absolute top-10 left-10 w-64 h-64 bg-kisan-500/10 rounded-full blur-3xl animate-blob"></div>
+    <div class="absolute bottom-10 right-10 w-80 h-80 bg-earth-500/10 rounded-full blur-3xl animate-blob" style="animation-delay: 3s;"></div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-hidden">
+      <h2 class="text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight leading-tight">Join the movement that's <span class="text-transparent bg-clip-text bg-gradient-to-r from-kisan-300 to-earth-300">transforming agriculture</span></h2>
+      <p class="mt-6 text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">Whether you grow it or buy it — KisanMitra ensures everyone gets a fair deal. Start your journey today.</p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="contact.html" class="group px-10 py-5 rounded-2xl font-bold text-lg bg-gradient-to-r from-kisan-400 to-kisan-500 text-kisan-950 shadow-2xl shadow-kisan-500/30 hover:shadow-kisan-500/50 hover:scale-105 transition-all duration-300">I'm a Farmer — Start Selling <span class="inline-block ml-2 group-hover:translate-x-1 transition-transform">🌾</span></a>
+        <a href="marketplace.html" class="group px-10 py-5 rounded-2xl font-bold text-lg glass text-white hover:bg-white/20 transition-all duration-300">I'm a Buyer — Start Buying <span class="inline-block ml-2 group-hover:translate-x-1 transition-transform">🛒</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gradient-to-b from-kisan-900 to-gray-950 text-white">
+    <div class="border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div><h3 class="text-2xl lg:text-3xl font-bold">Ready to transform your farming business?</h3><p class="text-kisan-300/70 mt-2">Join thousands of farmers and buyers on KisanMitra today.</p></div>
+          <a href="contact.html" class="px-8 py-4 rounded-2xl font-semibold bg-gradient-to-r from-kisan-400 to-kisan-500 text-kisan-950 hover:from-kisan-300 hover:to-kisan-400 transition-all shadow-xl shadow-kisan-500/20 hover:shadow-kisan-500/40 hover:scale-105 whitespace-nowrap">Start Selling Today →</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-kisan-400 to-kisan-600 flex items-center justify-center"><span class="text-lg">🌾</span></div>
+            <span class="text-xl font-bold">Kisan<span class="text-kisan-400">Mitra</span></span>
+          </div>
+          <p class="text-gray-400 leading-relaxed max-w-sm">Empowering farmers by connecting them directly with buyers. No middlemen, better prices, fresher produce. A Design Thinking innovation project.</p>
+          <div class="flex gap-3 mt-6">
+            <span class="w-10 h-10 rounded-xl bg-white/5 hover:bg-kisan-500/20 border border-white/10 hover:border-kisan-500/30 flex items-center justify-center text-sm text-gray-400 hover:text-kisan-400 transition-all cursor-pointer">T</span>
+            <span class="w-10 h-10 rounded-xl bg-white/5 hover:bg-kisan-500/20 border border-white/10 hover:border-kisan-500/30 flex items-center justify-center text-sm text-gray-400 hover:text-kisan-400 transition-all cursor-pointer">L</span>
+            <span class="w-10 h-10 rounded-xl bg-white/5 hover:bg-kisan-500/20 border border-white/10 hover:border-kisan-500/30 flex items-center justify-center text-sm text-gray-400 hover:text-kisan-400 transition-all cursor-pointer">I</span>
+            <span class="w-10 h-10 rounded-xl bg-white/5 hover:bg-kisan-500/20 border border-white/10 hover:border-kisan-500/30 flex items-center justify-center text-sm text-gray-400 hover:text-kisan-400 transition-all cursor-pointer">Y</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Platform</h4>
+          <ul class="space-y-3"><li><a href="how-it-works.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">How It Works</a></li><li><a href="marketplace.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Marketplace</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">For Farmers</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">For Buyers</a></li></ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Company</h4>
+          <ul class="space-y-3"><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">About Us</a></li><li><a href="contact.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Contact</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Careers</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Blog</a></li></ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Support</h4>
+          <ul class="space-y-3"><li><a href="contact.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Help Center</a></li><li><a href="#faq" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">FAQs</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Privacy Policy</a></li><li><a href="about.html" class="text-gray-400 hover:text-kisan-400 transition-colors text-sm">Terms of Service</a></li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-gray-500 text-sm">© 2025 KisanMitra. A Design Thinking Project — CUTM1021. All rights reserved.</p>
+        <p class="text-gray-600 text-xs">Built with ❤️ for Indian Farmers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
